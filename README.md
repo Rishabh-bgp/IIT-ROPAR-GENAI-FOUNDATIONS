@@ -155,7 +155,7 @@ You are free to use, copy, modify, merge, publish, distribute, and build upon th
 
 **Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
 
-**Rishabh Aryan**  
+**Er. Rishabh Aryan**  
 Indian Institute of Information Technology Bhagalpur  
 Focus: Interpretable machine learning, data mining pipelines, predictive engineering analytics, and open AI education.  
 GitHub: [@Rishabh-bgp](https://github.com/Rishabh-bgp)  
