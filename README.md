@@ -153,6 +153,8 @@ You are free to use, copy, modify, merge, publish, distribute, and build upon th
 
 ## About the Maintainer
 
+**Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
+
 **Er. Rishabh Aryan**  
 Indian Institute of Information Technology Bhagalpur  
 Focus: Interpretable machine learning, data mining pipelines, predictive engineering analytics, and open AI education.  
